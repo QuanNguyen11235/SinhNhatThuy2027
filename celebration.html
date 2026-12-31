@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sinh Nhật Thùy</title>
+    <link rel="icon" type="image/png" href="image/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="celebration-page">
+    <canvas id="fx"></canvas>
+    <button
+      class="music-toggle"
+      id="musicToggle"
+      type="button"
+      aria-label="Phát nhạc"
+      aria-pressed="false"
+      title="Phát nhạc"
+      data-hint="Nhấn để phát nhạc">
+      <svg class="music-toggle__play" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M8 5v14l11-7z" />
+      </svg>
+      <svg class="music-toggle__pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M6 5h4v14H6zM14 5h4v14h-4z" />
+      </svg>
+    </button>
+    <div class="celebration-layout">
+      <img class="birthday-cake" src="image/BirthdayCake.gif" alt="Bánh sinh nhật" />
+      <main class="card card--celebration">
+        <div class="year">2027</div>
+        <h1>Mừng Sinh Nhật Minh Thùy</h1>
+        <p id="wish"></p>
+        <img id="wishImage" class="wish-image" alt="Hình minh họa lời chúc" hidden />
+        <div class="actions">
+          <button id="nextWish" type="button">Đổi lời chúc</button>
+          <a class="button-link" href="index.html">Quay lại đếm ngược</a>
+        </div>
+        <audio id="song" autoplay loop preload="auto">
+          <source src="image/HappyBirthday.mp3" type="audio/mpeg" />
+          Trình duyệt của bạn không hỗ trợ phát âm thanh.
+        </audio>
+      </main>
+      <img class="lion-dance lion-dance--right" src="image/Lion-dance.gif" alt="Múa lân" />
+    </div>
+    <script src="celebration.js" defer></script>
+  </body>
+</html>
